@@ -78,7 +78,7 @@ and are not a package parameter.
 
 - [ ] T018 Add the standard badge block from the preset's `artifacts/readme-badges.md`,
   replacing `{{PACKAGE_NAME}}`, `{{ORG}}`, `{{REPO}}`, `{{DEFAULT_BRANCH}}` (PHP version,
-  latest version, license, Required CI, codecov, Mutation testing). CI and codecov
+  latest version, license, Continuous Integration, codecov, Mutation testing). CI and codecov
   badge URLs carry no `?branch=` parameter, so they always point at the default branch. The
   Stryker mutation badge URL embeds the branch segment; update that segment in both the badge
   URL and the dashboard link whenever the default branch changes. Update `README.md`
