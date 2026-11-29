@@ -94,7 +94,7 @@ test/
 
 ## Reference Mechanics (required workflow contract)
 
-`webinertia/.github` owns `.github/workflows/org-required-ci.yml`; the organization ruleset binds it
+`webinertia/.github` owns `.github/workflows/continuous-integration.yml`; the organization ruleset binds it
 to every repository, and that config repository's default branch is the ref it runs at. GitHub
 invokes it directly, so a repository cannot pass `with:` inputs - per-package variation arrives as
 `webware-ci.json` in the repository root:
@@ -235,7 +235,7 @@ Consumer obligations derived from the contract:
 ### Phase 6: README badges
 
 - `README.md`: standard badge block from the preset's `artifacts/readme-badges.md` (PHP
-  version, latest version, license, Required CI, codecov, Mutation testing). CI and
+  version, latest version, license, Continuous Integration, codecov, Mutation testing). CI and
   codecov badge URLs carry no `?branch=` parameter, so they always point at the default branch.
   The Stryker mutation badge URL embeds the branch segment; update that segment in both the
   badge URL and the dashboard link whenever the default branch changes.
