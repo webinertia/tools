@@ -11,7 +11,8 @@ acting, and again before reporting. The non-negotiables:
 - Anything else you notice gets one line at most, with no proposed fix.
 - Never close a reply with a condensed restatement of it, and never present an inference as a
   measurement.
-- Every change lands through a pull request. Releases and tags belong to the repository owner.
+- Every change lands through a pull request. A release is the annotated tag plus the published
+  GitHub release, made only when the repository owner asks for one.
 
 ## Container runtime: WSL containers on Windows
 

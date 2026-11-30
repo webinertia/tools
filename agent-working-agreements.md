@@ -31,9 +31,10 @@ remembers. Every package receives it as
 
 - Every change lands through a pull request. Never push directly to a default or version branch.
 - Commit identity is the repository owner's. Never override, derive or fabricate it.
-- **Releases and tags belong to the repository owner.** Never create, move or delete a tag, never
-  run `gh release create/edit/delete`, never `git push --tags` - even when asked to "ship".
-  Prepare the branch and the pull request, then stop.
+- **A release is the annotated tag and the published GitHub release together, and only when the
+  repository owner asks for one.** Create the tag and publish the release for it in the same pass; a
+  tag on its own is not a release. Never release on your own initiative, never move or delete an
+  existing tag, never edit or delete a published release, and never `git push --tags`.
 - Leave each clone parked on its default branch, fast-forwarded, working tree clean, before moving
   to another repository. Remove scratch worktrees when the task ends.
 
